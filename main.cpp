@@ -1,0 +1,1 @@
+#include <iostream>\n#include <string>\nstruct Product{std::string name,barcode,expiry;int stock;double price;};\nint main(){Product p{"Premium Rice 5kg","890100001","2027-02-18",24,850}; std::cout<<p.name<<" stock="<<p.stock<<"\\n"; return 0;}\n
